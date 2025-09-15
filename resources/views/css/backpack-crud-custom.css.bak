@@ -1,0 +1,327 @@
+/* FutureTech Funders - Backpack CRUD Custom Theme */
+/* Additional styling for CRUD operations */
+
+/* ===== CRUD FORMS ===== */
+.crud-form {
+    background-color: var(--primary-white) !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* ===== FORM GROUPS ===== */
+.form-group {
+    margin-bottom: 20px !important;
+}
+
+.form-group label {
+    color: var(--primary-black) !important;
+    font-weight: 600 !important;
+    margin-bottom: 8px !important;
+    display: block !important;
+}
+
+/* ===== INPUT FIELDS ===== */
+.form-control,
+.form-select,
+.form-textarea {
+    border: 2px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-textarea:focus {
+    border-color: var(--primary-red) !important;
+    box-shadow: 0 0 0 0.2rem rgba(220, 38, 38, 0.25) !important;
+    outline: none !important;
+}
+
+/* ===== SELECT2 DROPDOWNS ===== */
+.select2-container--default .select2-selection--single {
+    border: 2px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    height: 45px !important;
+}
+
+.select2-container--default .select2-selection--single:focus {
+    border-color: var(--primary-red) !important;
+    box-shadow: 0 0 0 0.2rem rgba(220, 38, 38, 0.25) !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 45px !important;
+    padding-left: 16px !important;
+    color: var(--primary-black) !important;
+}
+
+.select2-dropdown {
+    border: 2px solid var(--primary-red) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+.select2-results__option--highlighted[aria-selected] {
+    background-color: var(--primary-red) !important;
+    color: var(--primary-white) !important;
+}
+
+/* ===== FILE UPLOADS ===== */
+.file-upload {
+    border: 2px dashed var(--border-color) !important;
+    border-radius: 8px !important;
+    padding: 20px !important;
+    text-align: center !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.file-upload:hover {
+    border-color: var(--primary-red) !important;
+    background-color: var(--hover-bg) !important;
+}
+
+.file-upload.dragover {
+    border-color: var(--primary-red) !important;
+    background-color: var(--hover-bg) !important;
+}
+
+/* ===== CRUD TABLES ===== */
+.crud-table {
+    background-color: var(--primary-white) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.crud-table .table {
+    margin-bottom: 0 !important;
+}
+
+.crud-table .table thead th {
+    background: linear-gradient(135deg, var(--primary-red) 0%, var(--primary-red-dark) 100%) !important;
+    color: var(--primary-white) !important;
+    font-weight: 600 !important;
+    border: none !important;
+    padding: 16px 12px !important;
+}
+
+.crud-table .table tbody tr:nth-child(even) {
+    background-color: rgba(220, 38, 38, 0.02) !important;
+}
+
+.crud-table .table tbody tr:hover {
+    background-color: var(--hover-bg) !important;
+}
+
+.crud-table .table tbody td {
+    padding: 16px 12px !important;
+    border-color: var(--border-color) !important;
+    vertical-align: middle !important;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.crud-action-buttons {
+    display: flex !important;
+    gap: 8px !important;
+    align-items: center !important;
+}
+
+.btn-sm {
+    padding: 6px 12px !important;
+    font-size: 12px !important;
+    border-radius: 6px !important;
+}
+
+/* ===== CRUD OPERATIONS ===== */
+.crud-operation {
+    background-color: var(--primary-white) !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    margin-bottom: 20px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.crud-operation h3 {
+    color: var(--primary-black) !important;
+    font-weight: 600 !important;
+    margin-bottom: 20px !important;
+    border-bottom: 2px solid var(--primary-red) !important;
+    padding-bottom: 10px !important;
+}
+
+/* ===== FILTERS & SEARCH ===== */
+.crud-filters {
+    background-color: var(--primary-white) !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    margin-bottom: 20px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.crud-filters h4 {
+    color: var(--primary-black) !important;
+    font-weight: 600 !important;
+    margin-bottom: 15px !important;
+}
+
+.filter-group {
+    margin-bottom: 15px !important;
+}
+
+.filter-group label {
+    color: var(--primary-black) !important;
+    font-weight: 500 !important;
+    margin-bottom: 5px !important;
+    display: block !important;
+}
+
+/* ===== PAGINATION ===== */
+.crud-pagination {
+    background-color: var(--primary-white) !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    margin-top: 20px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.pagination {
+    justify-content: center !important;
+    margin: 0 !important;
+}
+
+/* ===== MODALS ===== */
+.crud-modal .modal-content {
+    border-radius: 12px !important;
+    border: none !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+.crud-modal .modal-header {
+    background: linear-gradient(135deg, var(--primary-red) 0%, var(--primary-red-dark) 100%) !important;
+    color: var(--primary-white) !important;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+.crud-modal .modal-title {
+    color: var(--primary-white) !important;
+    font-weight: 600 !important;
+}
+
+.crud-modal .modal-body {
+    padding: 20px !important;
+}
+
+.crud-modal .modal-footer {
+    background-color: #F9FAFB !important;
+    border-top: 1px solid var(--border-color) !important;
+    border-radius: 0 0 12px 12px !important;
+}
+
+/* ===== ALERTS & NOTIFICATIONS ===== */
+.crud-alert {
+    border-radius: 8px !important;
+    border: none !important;
+    margin-bottom: 20px !important;
+}
+
+.crud-alert.alert-success {
+    background-color: rgba(220, 38, 38, 0.1) !important;
+    color: var(--primary-red-dark) !important;
+    border-left: 4px solid var(--primary-red) !important;
+}
+
+.crud-alert.alert-danger {
+    background-color: rgba(0, 0, 0, 0.1) !important;
+    color: var(--primary-black) !important;
+    border-left: 4px solid var(--primary-black) !important;
+}
+
+.crud-alert.alert-warning {
+    background-color: rgba(220, 38, 38, 0.1) !important;
+    color: var(--primary-red-dark) !important;
+    border-left: 4px solid var(--primary-red-light) !important;
+}
+
+.crud-alert.alert-info {
+    background-color: rgba(0, 0, 0, 0.1) !important;
+    color: var(--primary-black) !important;
+    border-left: 4px solid var(--primary-black-light) !important;
+}
+
+/* ===== TOOLTIPS & POPOVERS ===== */
+.crud-tooltip .tooltip-inner {
+    background-color: var(--primary-black) !important;
+    color: var(--primary-white) !important;
+    border-radius: 6px !important;
+    font-size: 12px !important;
+}
+
+.crud-popover .popover {
+    border: 1px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+.crud-popover .popover-header {
+    background-color: var(--primary-white) !important;
+    color: var(--primary-black) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    font-weight: 600 !important;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .crud-table {
+        overflow-x: auto !important;
+    }
+    
+    .crud-action-buttons {
+        flex-direction: column !important;
+        gap: 5px !important;
+    }
+    
+    .crud-filters {
+        padding: 15px !important;
+    }
+    
+    .crud-operation {
+        padding: 15px !important;
+    }
+}
+
+/* ===== ANIMATIONS ===== */
+.crud-table tbody tr {
+    transition: all 0.2s ease-in-out !important;
+}
+
+.crud-table tbody tr:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    transform: translateY(-1px) !important;
+}
+
+/* ===== CUSTOM SCROLLBAR FOR TABLES ===== */
+.crud-table::-webkit-scrollbar {
+    height: 8px;
+}
+
+.crud-table::-webkit-scrollbar-track {
+    background: #F1F1F1;
+    border-radius: 4px;
+}
+
+.crud-table::-webkit-scrollbar-thumb {
+    background: var(--primary-red);
+    border-radius: 4px;
+}
+
+.crud-table::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-red-dark);
+}
